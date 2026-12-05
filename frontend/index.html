@@ -12,11 +12,13 @@
     <nav>
         <a href="#about">O Księdze</a>
         <a href="#cookbook">Lista przepisów</a>
+        <a href="recipe_add.html">Dodaj własny przepis</a>
         <a href="#planned">Zaplanowane funkcje</a>
     </nav>
     </header>
 
     <main>
+        
         <section id="about">
             <h2>O Księdze</h2>
             <p>Witaj w Wielkiej Księdze Przepisów!
@@ -43,7 +45,47 @@
                 <li>Zalogowani użytkownicy oprócz tego będą mogli dodawać swoje przepisy oraz dodawać do zakładki "Ulubione" inne przepisy</li>
             </ul>
         </section>
+
+        <section id="sort">
+            <form method="get">
+                <div>
+                    <h2>
+                        Sortuj kategorie przepisów
+                    </h2>
+                </div>
+                <div>
+                    <label for="search-category">
+                    <select
+                    id="search-category"
+                    name="category"
+                    >
+                    <option value="">
+                        Wszystkie
+                    </option>
+                    <option value="breakfast">
+                        Śniadanie
+                    </option>
+                    <option value="lunch">
+                        Lunch
+                    </option>
+                    <option value="dinner">
+                        Obiad
+                    </option>
+                    <option value="snacks">
+                        Na przegryzkę
+                    </option>
+                    <option value="sweet">
+                        Deser
+                    </option>
+                    <option value="drink">
+                        Napoje
+                    </option>
+                    </label>
+                </div>
+            </form>
+        </section>
     </main>
+
     <footer>
         <p>Projekt zaliczeniowy - Projektowanie aplikacji webowych</p>
     </footer>
