@@ -43,24 +43,18 @@
                     accept=".jpg, .jpeg, .png"
                     required
                     >
-                    <button type="submit">
-                        Dodaj zdjęcie
-                    </button>
                 </div>
                 
                 <div>
                 <label for="category">
                     Kategoria:
                 </label>
-                <select id="category" name="category">
+                <select id="category" name="category" required>
                     <option value="">
                         Wybierz kategorię
                     </option>
                     <option value="breakfast">
                         Śniadanie
-                    </option>
-                    <option value="lunch">
-                        Lunch
                     </option>
                     <option value="dinner">
                         Obiad
@@ -75,6 +69,40 @@
                         Napoje
                     </option>
                 </select>
+                </div>
+
+                <div>
+                    <label for="source">
+                        Źródło przepisu:
+                    </label>
+                    <select id="source" name="source" required>
+                        <option value="">
+                            Wybierz źródło
+                        </option>
+                        <option value="book">
+                            Książka kucharska
+                        </option>
+                        <option value="internet">
+                            Internet
+                        </option>
+                        <option value="family">
+                            Przepis rodzinny
+                        </option>
+                        <option value="other">
+                            Inne
+                        </option>
+                    </select>
+                </div>
+                <div>
+                    <label for="source_name">
+                        Zostaw nazwę i autora książki, link do przepisu w internecie,
+                        lub skąd pochodzi przepis jeśli wybrałeś opcję "Inne":
+                    </label>
+                    <input
+                        type="text"
+                        id="source_name"
+                        name="source_name"
+                        maxlength="100"
                 </div>
 
                 <div>
